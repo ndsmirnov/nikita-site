@@ -19,7 +19,6 @@ const covers = ['elfimov', 'barakovsky', 'zimin', 'zimin2', 'fedorov', 'elfimov2
     <section class="ph-hero">
       <div class="ph-bg" style="--img:url('/img/pod/studio-guests.webp')"></div>
       <div class="wrap ph-hero-in">
-        <div class="kicker">{p.hero.kicker}</div>
         <h1 class="split">
           {p.hero.title.split(' ').map((w, i) => <span class="w"><span style={`--i:${i}`}>{w}</span></span>)}
           <span class="accent">{p.hero.accent.split(' ').map((w, i) => <span class="w"><span style={`--i:${i + 3}`}>{w}</span></span>)}</span>
@@ -45,7 +44,6 @@ const covers = ['elfimov', 'barakovsky', 'zimin', 'zimin2', 'fedorov', 'elfimov2
     <section id="cases" class="ph-cases">
       <div class="wrap">
         <div class="sec-head reveal">
-          <div class="kicker">{p.cases.kicker}</div>
           <h2>{p.cases.title}</h2>
           <p class="lead">{p.cases.lead}</p>
         </div>
@@ -105,16 +103,15 @@ const covers = ['elfimov', 'barakovsky', 'zimin', 'zimin2', 'fedorov', 'elfimov2
     <section class="ph-gets">
       <div class="wrap">
         <div class="sec-head reveal">
-          <div class="kicker">{p.gets.kicker}</div>
           <h2>{p.gets.title}</h2>
         </div>
         <div class="gets-grid">
           {p.gets.items.map(([a, b], i) => (
-            <div class="get reveal spot" style={`--d:${i * 70}ms`}><span class="n">0{i + 1}</span><b>{a}</b><span>{b}</span></div>
+            <div class="get reveal spot" style={`--d:${i * 70}ms`}><b>{a}</b><span>{b}</span></div>
           ))}
         </div>
         <div class="who reveal">
-          <div><div class="kicker">{p.who.kicker}</div><h3>{p.who.title}</h3></div>
+          <div><h3>{p.who.title}</h3></div>
           <ul>{p.who.items.map((x) => <li>{x}</li>)}</ul>
         </div>
         <div class="steps dark reveal" data-steps>
@@ -128,7 +125,7 @@ const covers = ['elfimov', 'barakovsky', 'zimin', 'zimin2', 'fedorov', 'elfimov2
     <section class="ph-eps">
       <div class="wrap">
         <div class="sec-head row reveal">
-          <div><div class="kicker">{p.episodes.kicker}</div><h2>{p.episodes.title}</h2></div>
+          <div><h2>{p.episodes.title}</h2></div>
           <div class="podcast-cta">
             <a class="btn btn-ghost" href={LINKS.podcast} target="_blank" rel="noopener"><span class="arrow">{p.episodes.all}</span></a>
             <a class="btn btn-ghost" href={LINKS.mave} target="_blank" rel="noopener">{p.episodes.mave}</a>
@@ -148,7 +145,6 @@ const covers = ['elfimov', 'barakovsky', 'zimin', 'zimin2', 'fedorov', 'elfimov2
     <section id="contact" class="contact ph-contact">
       <div class="wrap contact-grid">
         <div class="reveal">
-          <div class="kicker">{p.cta.kicker}</div>
           <h2>{p.cta.title}</h2>
           <p class="lead">{p.cta.lead}</p>
           <div class="direct">
